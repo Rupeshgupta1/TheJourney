@@ -37,6 +37,21 @@ const ExperienceCard = ({ experience }) => {
         >
           {experience.company_name}
         </p>
+        {experience.links && (
+          <div className='mt-2 flex gap-4'>
+            {experience.links.map(({ label, url }) => (
+              <a
+                key={url}
+                href={url}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='text-accent text-[14px] font-semibold hover:underline'
+              >
+                {label} ↗
+              </a>
+            ))}
+          </div>
+        )}
       </div>
 
       <ul className='mt-5 list-disc ml-5 space-y-2'>

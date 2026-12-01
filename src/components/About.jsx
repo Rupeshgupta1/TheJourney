@@ -3,7 +3,7 @@ import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
-import { currentlyBuilding, services, stats } from "../constants";
+import { services, stats } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
 import Counter from "./ui/Counter";
@@ -32,7 +32,7 @@ const ServiceCard = ({ index, title, icon }) => (
 const Stats = () => (
   <motion.dl
     variants={fadeIn("up", "tween", 0.2, 0.8)}
-    className='mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4'
+    className='mt-10 grid max-w-2xl grid-cols-2 gap-4'
   >
     {stats.map(({ value, suffix, label }) => (
       <div
@@ -49,32 +49,6 @@ const Stats = () => (
       </div>
     ))}
   </motion.dl>
-);
-
-const CurrentlyBuilding = () => (
-  <motion.div
-    variants={fadeIn("up", "tween", 0.3, 0.8)}
-    className='mt-6 rounded-2xl border border-line bg-tertiary/70 p-6'
-  >
-    <div className='flex items-center gap-2'>
-      <span className='relative flex h-2.5 w-2.5'>
-        <span className='absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-400 opacity-75' />
-        <span className='relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-500' />
-      </span>
-      <p className='text-sm font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400'>
-        Currently building
-      </p>
-    </div>
-
-    <ul className='mt-4 grid gap-4 md:grid-cols-2'>
-      {currentlyBuilding.map(({ name, detail }) => (
-        <li key={name}>
-          <p className='font-bold text-ink'>{name}</p>
-          <p className='mt-1 text-[14px] text-secondary'>{detail}</p>
-        </li>
-      ))}
-    </ul>
-  </motion.div>
 );
 
 const About = () => {
@@ -97,7 +71,6 @@ const About = () => {
       </motion.p>
 
       <Stats />
-      <CurrentlyBuilding />
 
       <div className='mt-16 flex flex-wrap gap-10'>
         {services.map((service, index) => (
