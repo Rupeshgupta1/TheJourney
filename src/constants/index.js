@@ -47,17 +47,6 @@ const roles = [
   "UI Enthusiast",
 ];
 
-const currentlyBuilding = [
-  {
-    name: "Kredemy School ERP",
-    detail: "Frontend for core modules: Marksheet, Teacher and Asset Management",
-  },
-  {
-    name: "eNACH Console",
-    detail: "A fintech dashboard, built from the ground up",
-  },
-];
-
 const services = [
   { title: "Frontend Developer", icon: web },
   { title: "MERN Stack Developer", icon: backend },
@@ -81,17 +70,29 @@ const technologies = [
 
 const experiences = [
   {
+    title: "Jr Odoo Developer",
+    company_name: "DX8 Technologies Private Limited, Noida",
+    links: [
+      { label: "Website", url: "https://dxeight.com/" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/company/dx8/" },
+    ],
+    icon: web,
+    iconBg: "#7c2d12",
+    date: "Joining Dec 2026",
+    points: ["Joining as Jr Odoo Developer on 11 December 2026."],
+  },
+  {
     title: "Front End Development Intern",
     company_name: "Retax Infotech Private Limited (WFH)",
+    links: [{ label: "Kredemy", url: "https://kredemy.com/" }],
     icon: web,
     iconBg: "#2563eb",
-    date: "Aug 2026 - Present",
+    date: "Aug 2026 - Nov 2026",
     points: [
-      "Building Kredemy, an AI-powered School ERP & Accounting platform trusted by 500+ schools and managing 50,000+ students.",
-      "Designed and shipped the public landing page, live at kredemy.com.",
-      "End-to-end frontend for core ERP modules (Marksheet, Teacher Management, Asset Management, Leaving Certificate, ID Card Print) at erp.kredemy.com.",
-      "Set up platform authentication with NextAuth (Auth.js) and Keycloak.",
-      "Building the eNACH Console fintech dashboard from the ground up, aligned with the company's product design standards.",
+      "Designed and built the public landing page for Kredemy, a School ERP & Accounting platform, and shipped it to production.",
+      "Designed and developed responsive frontend interfaces for core modules of the school ERP.",
+      "Implemented user authentication using NextAuth (Auth.js).",
+      "Designed the UI and built the frontend of a fintech dashboard from the ground up, following the existing design standards.",
     ],
   },
   {
@@ -227,8 +228,6 @@ const projects = [
 const stats = [
   { value: projects.length, suffix: "", label: "Projects built" },
   { value: technologies.length, suffix: "", label: "Technologies" },
-  { value: 500, suffix: "+", label: "Schools on Kredemy" },
-  { value: 50, suffix: "K+", label: "Students managed on Kredemy" },
 ];
 
 export {
@@ -239,6 +238,5 @@ export {
   projects,
   socials,
   roles,
-  currentlyBuilding,
   stats,
 };
