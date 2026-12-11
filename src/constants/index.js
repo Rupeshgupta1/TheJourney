@@ -91,7 +91,11 @@ const experiences = [
   {
     title: "Front End Development Intern",
     company_name: "Retax Infotech Private Limited (WFH)",
-    links: [{ label: "Kredemy", url: "https://kredemy.com/" }],
+    links: [
+      { label: "Kredemy", url: "https://kredemy.com/" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/company/kredemy/home/" },
+    ],
+    address: "B-308, Swagalt Clifton, Althan, Surat, Gujarat 395017",
     icon: retaxLogo,
     iconBg: "#2563eb",
     date: "Aug 2026 - Nov 2026",
