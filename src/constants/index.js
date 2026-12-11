@@ -207,10 +207,10 @@ const projects = [
     live_link: "https://agent-6a1665444af253f111950211--project-cityp.netlify.app/",
   },
   {
-    name: "Portfolio 3.0",
+    name: "TheJourney",
     category: "Frontend",
     description:
-      "Modern developer portfolio featuring Three.js 3D animations, interactive desktop PC model, scroll-based transitions and fully responsive design. Built with React, Vite and Tailwind CSS — optimized for performance with lazy loading and code splitting.",
+      "Modern personal website featuring Three.js 3D animations, interactive desktop PC model, scroll-based transitions and fully responsive design. Built with React, Vite and Tailwind CSS — optimized for performance with lazy loading and code splitting.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "three.js", color: "green-text-gradient" },
@@ -218,7 +218,7 @@ const projects = [
       { name: "vite", color: "blue-text-gradient" },
     ],
     image: ghibliPortfolio,
-    source_code_link: "https://github.com/Rupeshgupta1/Portfolio-3.0.git",
+    source_code_link: "https://github.com/Rupeshgupta1/TheJourney",
     live_link: "https://portfolio-3-0-cyan.vercel.app/",
   },
 ];
