@@ -1,33 +1,33 @@
 import React from "react";
-import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
-import { services, stats } from "../constants";
+import { technologies, stats } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
 import Counter from "./ui/Counter";
 
-const ServiceCard = ({ index, title, icon }) => (
-  <Tilt className='xs:w-[250px] w-full'>
-    <motion.div
-      variants={fadeIn("up", "spring", index * 0.15, 0.8)}
-      className='w-full brand-gradient p-[1px] rounded-[20px] shadow-card transition-shadow duration-300 hover:shadow-card-hover'
-    >
-      <div className='bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col'>
-        <img
-          src={icon}
-          alt='web-development'
-          className='w-16 h-16 object-contain'
-        />
+const frontendNames = [
+  "HTML 5",
+  "CSS 3",
+  "JavaScript",
+  "TypeScript",
+  "React JS",
+  "Tailwind CSS",
+  "Three JS",
+  "figma",
+];
 
-        <h3 className='text-ink text-[20px] font-bold text-center'>
-          {title}
-        </h3>
-      </div>
-    </motion.div>
-  </Tilt>
-);
+const techGroups = [
+  {
+    label: "Frontend and UI",
+    items: technologies.filter((t) => frontendNames.includes(t.name)),
+  },
+  {
+    label: "Backend basics and tools",
+    items: technologies.filter((t) => !frontendNames.includes(t.name)),
+  },
+];
 
 const Stats = () => (
   <motion.dl
@@ -51,6 +51,32 @@ const Stats = () => (
   </motion.dl>
 );
 
+const TechStack = () => (
+  <motion.div
+    variants={fadeIn("up", "tween", 0.3, 0.8)}
+    className='mt-14 flex max-w-3xl flex-col gap-8'
+  >
+    {techGroups.map(({ label, items }) => (
+      <div key={label}>
+        <p className='mb-3 text-[13px] font-semibold uppercase tracking-wider text-secondary'>
+          {label}
+        </p>
+        <ul className='flex flex-wrap gap-3'>
+          {items.map(({ name, icon }) => (
+            <li
+              key={name}
+              className='flex items-center gap-2.5 rounded-2xl border border-line bg-tertiary/70 px-4 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-accent/50'
+            >
+              <img src={icon} alt='' className='h-6 w-6 object-contain' />
+              {name}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </motion.div>
+);
+
 const About = () => {
   return (
     <>
@@ -63,20 +89,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I'm a frontend developer who designs and builds responsive,
+        user-friendly interfaces with React, TypeScript and Tailwind CSS. I'm a
+        quick learner and I like working closely with teams and clients to turn
+        real-world problems into clean, scalable products.
       </motion.p>
 
       <Stats />
 
-      <div className='mt-16 flex flex-wrap gap-10'>
-        {services.map((service, index) => (
-          <ServiceCard key={service.title} index={index} {...service} />
-        ))}
-      </div>
+      <TechStack />
     </>
   );
 };

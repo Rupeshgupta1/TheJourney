@@ -37,6 +37,14 @@ const ExperienceCard = ({ experience }) => {
         >
           {experience.company_name}
         </p>
+        {experience.address && (
+          <p
+            className='text-secondary text-[13px] mt-1 leading-[20px]'
+            style={{ margin: 0, marginTop: 4 }}
+          >
+            📍 {experience.address}
+          </p>
+        )}
         {experience.links && (
           <div className='mt-2 flex gap-4'>
             {experience.links.map(({ label, url }) => (
@@ -53,6 +61,15 @@ const ExperienceCard = ({ experience }) => {
           </div>
         )}
       </div>
+
+      {experience.image && (
+        <img
+          src={experience.image}
+          alt={experience.imageAlt || experience.company_name}
+          loading='lazy'
+          className='mt-4 w-full aspect-[4/3] object-cover rounded-xl border border-line'
+        />
+      )}
 
       <ul className='mt-5 list-disc ml-5 space-y-2'>
         {experience.points.map((point, index) => (

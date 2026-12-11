@@ -24,6 +24,9 @@ import ghibliFinance from "../assets/ghibli-finance.webp";
 import ghibliPackers from "../assets/ghibli-packers.webp";
 import ghibliPortfolio from "../assets/ghibli-portfolio.webp";
 import aivoaComplaint from "../assets/aivoa-complaint.webp";
+import dx8Logo from "../assets/dx8-logo.svg";
+import retaxLogo from "../assets/retax-logo.svg";
+import dx8Office from "../assets/dx8-office.webp";
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -73,19 +76,23 @@ const experiences = [
     title: "Jr Odoo Developer",
     company_name: "DX8 Technologies Private Limited, Noida",
     links: [
-      { label: "Website", url: "https://dxeight.com/" },
+      { label: "Website", url: "https://dx8.in/" },
       { label: "LinkedIn", url: "https://www.linkedin.com/company/dx8/" },
     ],
-    icon: web,
+    address:
+      "Tower C, The Iconic Corenthum, 1st Floor, Ofis Square, Sector 62, Noida, Uttar Pradesh 201309",
+    image: dx8Office,
+    imageAlt: "DX8 Technologies office building, Sector 62, Noida",
+    icon: dx8Logo,
     iconBg: "#7c2d12",
-    date: "Joining Dec 2026",
-    points: ["Joining as Jr Odoo Developer on 11 December 2026."],
+    date: "Dec 2026 - Present",
+    points: ["Started as Jr Odoo Developer on 11 December 2026."],
   },
   {
     title: "Front End Development Intern",
     company_name: "Retax Infotech Private Limited (WFH)",
     links: [{ label: "Kredemy", url: "https://kredemy.com/" }],
-    icon: web,
+    icon: retaxLogo,
     iconBg: "#2563eb",
     date: "Aug 2026 - Nov 2026",
     points: [
@@ -93,19 +100,6 @@ const experiences = [
       "Designed and developed responsive frontend interfaces for core modules of the school ERP.",
       "Implemented user authentication using NextAuth (Auth.js).",
       "Designed the UI and built the frontend of a fintech dashboard from the ground up, following the existing design standards.",
-    ],
-  },
-  {
-    title: "MERN Stack & Frontend Developer",
-    company_name: "Freelance / Personal Projects",
-    icon: web,
-    iconBg: "#475569",
-    date: "2024 - Present",
-    points: [
-      "Architected and delivered 5+ production-grade web applications using React, Next.js, Node.js and MongoDB from scratch to deployment.",
-      "Built AI-powered tools integrating OpenAI GPT API, reducing manual effort by automating resume generation and task processing workflows.",
-      "Implemented microservices architecture with Docker, Kubernetes and CI/CD pipelines using GitHub Actions and ArgoCD.",
-      "Designed fully responsive, mobile-first UIs with Tailwind CSS and Framer Motion, achieving smooth 60fps animations.",
     ],
   },
 ];
